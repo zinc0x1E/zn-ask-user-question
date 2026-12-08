@@ -243,6 +243,7 @@ pi CLI 忽略这两条消息，绘制 `questionnaire.ts`。Pi Web 改为绘制�
 ## 开发
 
 ```sh
+npm install
 npm test
 npx tsc -p tsconfig.json
 npm pack --dry-run

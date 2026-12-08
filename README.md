@@ -258,6 +258,7 @@ next to another package that registers the same name (for example
 ## Development
 
 ```sh
+npm install
 npm test
 npx tsc -p tsconfig.json
 npm pack --dry-run
