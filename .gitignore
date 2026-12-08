@@ -1,0 +1,12 @@
+node_modules
+.pnpm-store/
+.next/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tgz
+.DS_Store
+.pi/
+.env
+.env.*

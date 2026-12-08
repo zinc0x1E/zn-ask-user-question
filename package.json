@@ -1,0 +1,63 @@
+{
+  "name": "zn-ask-user-question",
+  "version": "0.0.1",
+  "description": "A touch-first ask_user_question tool for pi and Pi Web: up to four questions, typed options, Markdown previews, notes, and free-form answers.",
+  "type": "module",
+  "license": "MIT",
+  "author": "zinc0x1E",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-web",
+    "ask-user-question",
+    "questionnaire",
+    "notes",
+    "touch"
+  ],
+  "homepage": "https://github.com/zinc0x1E/zn-ask-user-question#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zinc0x1E/zn-ask-user-question.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zinc0x1E/zn-ask-user-question/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": [
+    "answers.ts",
+    "config.ts",
+    "events.ts",
+    "extension.ts",
+    "multiline-input.ts",
+    "questionnaire.ts",
+    "web/",
+    "docs/",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./extension.ts",
+    "./events": "./events.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./extension.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"test/*.test.mjs\"",
+    "pack:check": "npm pack --dry-run"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
