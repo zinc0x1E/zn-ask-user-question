@@ -211,7 +211,7 @@ export default function askUserQuestion(pi: ExtensionAPI) {
       pi.events.emit(ASK_USER_ANSWER_RESULT_EVENT, {
         ...result,
         toolCallId: payload.toolCallId,
-        ...(payload.requestId !== undefined ? { requestId: payload.requestId } : {}),
+        ...(typeof payload.requestId === "string" ? { requestId: payload.requestId } : {}),
       } satisfies AskUserAnswerResultEventPayload);
     };
 
